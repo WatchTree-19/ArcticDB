@@ -41,11 +41,10 @@ from arcticdb.version_store.library import (
     ReadInfoRequest,
     ArcticInvalidApiUsageException,
     DeleteRequest,
+    UpdatePayload,
 )
 from tests.conftest import Marks
 from tests.util.marking import marks
-
-from python.arcticdb.version_store.library import UpdatePayload
 
 
 @pytest.fixture
